@@ -51,17 +51,17 @@ const isCurrent = (match: string | null) => match !== null && pathname.startsWit
 
   nav a {
     padding-block: 0.25rem;
-    border-bottom: 1px solid transparent;
+    background: linear-gradient(var(--blue), var(--blue)) left bottom / 0 1px no-repeat;
     font-size: 0.95rem;
     color: var(--cream);
     transition:
-      border-color var(--transition),
+      background-size 280ms ease,
       color var(--transition);
   }
 
   nav a:hover,
   nav a[aria-current='page'] {
-    border-bottom-color: var(--blue);
+    background-size: 100% 1px;
     color: var(--blue);
   }
 </style>

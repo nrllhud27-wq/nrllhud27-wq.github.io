@@ -228,3 +228,47 @@ a:hover {
 .site-footer :focus-visible {
   outline-color: var(--blue);
 }
+
+/* ========== Motion ========== */
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Page title area: items rise one after another when the page loads */
+.page-hero .container > * {
+  animation: rise 800ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.page-hero .container > :nth-child(2) {
+  animation-delay: 140ms;
+}
+
+.page-hero .container > :nth-child(3) {
+  animation-delay: 280ms;
+}
+
+/* Sections rise into view when scrolled to (the script adds .js and .is-visible) */
+.js main > section:not(.page-hero):not(.is-visible),
+.js main > article > section:not(.is-visible) {
+  opacity: 0;
+}
+
+.js main > section.is-visible,
+.js main > article > section.is-visible {
+  animation: rise 800ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-iteration-count: 1 !important;
+  }
+}
