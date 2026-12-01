@@ -1,4 +1,6 @@
 ---
+import { SITE } from '../data/site';
+
 const { pathname } = Astro.url;
 
 const links = [
@@ -6,6 +8,8 @@ const links = [
   { label: 'About', href: '/about', match: '/about' },
   { label: 'Contact', href: '/#contact', match: null },
 ];
+
+const cv = SITE.cv ? { label: 'CV', href: SITE.cv } : null;
 
 const isCurrent = (match: string | null) => match !== null && pathname.startsWith(match);
 ---
@@ -22,6 +26,15 @@ const isCurrent = (match: string | null) => match !== null && pathname.startsWit
               </a>
             </li>
           ))
+        }
+        {
+          cv && (
+            <li>
+              <a class="cv" href={cv.href} target="_blank" rel="noopener noreferrer">
+                {cv.label}
+              </a>
+            </li>
+          )
         }
       </ul>
     </nav>
@@ -43,6 +56,7 @@ const isCurrent = (match: string | null) => match !== null && pathname.startsWit
 
   ul {
     display: flex;
+    align-items: center;
     gap: clamp(0.875rem, 3vw, 2rem);
     list-style: none;
     margin: 0;
@@ -63,5 +77,20 @@ const isCurrent = (match: string | null) => match !== null && pathname.startsWit
   nav a[aria-current='page'] {
     background-size: 100% 1px;
     color: var(--blue);
+  }
+
+  nav a.cv {
+    padding: 0.3rem 0.9rem;
+    border: 1px solid var(--cream);
+    background: none;
+    font-weight: 600;
+    transition:
+      background var(--transition),
+      color var(--transition);
+  }
+
+  nav a.cv:hover {
+    background: var(--cream);
+    color: var(--burgundy);
   }
 </style>
