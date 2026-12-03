@@ -17,7 +17,7 @@ export const EDUCATION = {
 export const EXPERIENCE = [
   {
     role: 'Costing & Pricing Analyst Intern',
-    organization: 'PT Mamagreen Pacific',
+    organization: 'PT Mamagreen Pacific, Semarang, Indonesia',
     period: 'Aug 2026 – Present',
     points: [
       'Analyzed Bill of Materials (BOM) data using Microsoft Excel to calculate material costs and support product pricing assessments.',
@@ -27,7 +27,7 @@ export const EXPERIENCE = [
   },
   {
     role: 'Internship',
-    organization: 'Badan Pusat Statistik (BPS), Kabupaten Semarang',
+    organization: 'Badan Pusat Statistik (BPS), Semarang Regency, Indonesia',
     period: 'Apr 2025 – Jul 2025',
     points: [
       'Performed data entry and validation of village-level K3 budget recapitulation documents, ensuring accuracy and consistency in database records.',
