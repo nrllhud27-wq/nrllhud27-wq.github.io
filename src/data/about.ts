@@ -20,9 +20,9 @@ export const EXPERIENCE = [
     organization: 'PT Mamagreen Pacific',
     period: 'Aug 2026 – Present',
     points: [
-      'Analyzed product cost data from Bill of Materials (BOM) to calculate material and component costs for costing and pricing analysis.',
-      'Validated and cross-checked material and pricing data from R&D records and supplier catalogs to identify inconsistencies and improve data accuracy.',
-      'Conducted comparative and market price analysis by benchmarking similar products based on specifications, materials, dimensions, and quality to support pricing decisions.',
+      'Analyzed Bill of Materials (BOM) data using Microsoft Excel to calculate material costs and support product pricing assessments.',
+      'Validated supplier pricing data in USD and EUR against internal records and catalogs to identify discrepancies and ensure data accuracy.',
+      'Conducted comparative price analysis based on product specifications, materials, and dimensions to support pricing and quotation decisions.',
     ],
   },
   {

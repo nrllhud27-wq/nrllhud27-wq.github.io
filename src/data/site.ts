@@ -7,9 +7,7 @@ export const SITE = {
   email: 'nrllhud27@gmail.com',
   github: 'https://github.com/nrllhud27-wq',
   linkedin: 'https://www.linkedin.com/in/nurul-huda-332aa8246',
-  // Path of the CV file in the public folder, for example '/Nurul-Huda-CV.pdf'.
-  // While this is empty, the CV button stays hidden.
-  cv: '',
+  cv: '/Nurul-Huda-CV.pdf',
 };
 
 export const NAV = [
